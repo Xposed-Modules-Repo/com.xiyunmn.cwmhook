@@ -8,9 +8,9 @@
 [![libxposed API 102](https://img.shields.io/badge/libxposed-API%20102-7dd3fc?style=flat-square&labelColor=334155&color=7dd3fc)](https://github.com/libxposed/api)
 [![Kotlin](https://img.shields.io/badge/Kotlin-c4b5fd?style=flat-square&labelColor=334155&color=c4b5fd&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 
-CWMHook 是为刺猬猫阅读开发的 Xposed 模块，支持高级搜索、书籍屏蔽、第三方听书、阅读界面定制、章节导出和自动签到。
+CWMHook 是为刺猬猫阅读开发的 Xposed 模块，支持高级搜索、书内全文搜索、书籍屏蔽、第三方听书、阅读界面定制、章节导出和自动签到。
 
-当前版本 `2.1.0` · 适配刺猬猫阅读 `2.9.371`
+本文适用于 CWMHook `2.1.0` · 适配刺猬猫阅读 `2.9.371`
 
 [下载模块](https://github.com/Xposed-Modules-Repo/com.xiyunmn.cwmhook/releases/latest) · [查看源码](https://github.com/xiyunmn/CWMHook) · [反馈问题](https://github.com/xiyunmn/CWMHook/issues)
 
@@ -40,11 +40,13 @@ CWMHook 是为刺猬猫阅读开发的 Xposed 模块，支持高级搜索、书�
 
 - 书架搜索　点「搜书架」，按书名或作者跨分组查找，也可按标签筛选。
 - 高级搜索　点站内搜索框右侧的「高级」，按分类、标签、字数或更新时间筛选，关键词可留空。
+- 全文搜索　从阅读页「更多 → 全文搜索」进入，或长按正文选词搜索本书已缓存的内容。点结果可跳转并高亮原文。搜索历史按账号和书籍保存在本机，可随时清空。自动下载和整本下载仅限可读章节，不会自动购买。
 - 标签内搜索　在当前标签下按关键词查找作品。
 - 书籍屏蔽　按书名、作者、书号、分类、标签或字数隐藏作品，搜索和推荐列表会尽量补足。开启「长按快捷屏蔽」后，长按详情页书名即可增删规则。
 
 ### 阅读与听书
 
+- 文本交互增强　长按正文后拖动选柄调整复制范围，也可长按间帖、书评、回复或折叠的书籍简介，在弹窗中选取文字或复制全部。
 - 阅读背景　日间和夜间可分别设置纯色或图片背景，支持裁剪、旋转和镜像。
 - 字体与插图　导入、排序和切换本地字体，保存正文插图到相册。
 - 第三方听书　点阅读页顶部的耳机图标，选择「CWMHook」。支持后台续听、正文跟读、调速、章内回听和定时停止。
